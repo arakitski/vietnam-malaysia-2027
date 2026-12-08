@@ -371,4 +371,100 @@
   }
 
   loadChecklist();
+
+  // 13. Top-15 Activities Page: Filtering & Persistent Shortlist
+  const actCards = document.querySelectorAll('.act-card');
+  if (actCards.length > 0) {
+    const STAR_KEY = 'vnmy2027_shortlist_v1';
+    const actFilterBtns = document.querySelectorAll('#actFilterBar .filter-pill');
+    const starBtns = document.querySelectorAll('.star-btn');
+    const countBadge = document.getElementById('shortlistCountBadge');
+    const budgetText = document.getElementById('shortlistBudgetText');
+    const showShortlistBtn = document.getElementById('showShortlistOnlyBtn');
+    const clearShortlistBtn = document.getElementById('clearShortlistBtn');
+    let activeActFilter = 'all';
+
+    function getStarred() {
+      try {
+        return JSON.parse(localStorage.getItem(STAR_KEY) || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function saveStarred(map) {
+      localStorage.setItem(STAR_KEY, JSON.stringify(map));
+    }
+
+    function applyActFilter(filter) {
+      activeActFilter = filter;
+      actFilterBtns.forEach(b => b.classList.toggle('active', b.dataset.af === filter));
+      const starred = getStarred();
+      actCards.forEach(card => {
+        const cats = (card.dataset.acats || '').split(' ');
+        const isStarred = Boolean(starred[card.dataset.aid]);
+        let show = true;
+        if (filter === 'starred') show = isStarred;
+        else if (filter !== 'all') show = cats.includes(filter);
+        card.classList.toggle('hidden', !show);
+      });
+    }
+
+    function renderShortlistState() {
+      const starred = getStarred();
+      let count = 0;
+      let totalEur = 0;
+      actCards.forEach(card => {
+        const id = card.dataset.aid;
+        const isStarred = Boolean(starred[id]);
+        card.classList.toggle('starred', isStarred);
+        const btn = card.querySelector('.star-btn');
+        if (btn) {
+          btn.classList.toggle('active', isStarred);
+          btn.textContent = isStarred ? '⭐ В шортлисте' : '☆ В шортлист';
+        }
+        if (isStarred) {
+          count++;
+          totalEur += Number(card.dataset.eur || 0);
+        }
+      });
+      if (countBadge) countBadge.textContent = `⭐ В шортлисте: ${count} из ${actCards.length}`;
+      if (budgetText) {
+        const pln = Math.round(totalEur * 4.3);
+        budgetText.innerHTML = `Ориентир доп. трат на семью: <strong>~${totalEur} €</strong> (~${pln} zł)`;
+      }
+      const starredPill = document.querySelector('#actFilterBar [data-af="starred"]');
+      if (starredPill) starredPill.textContent = `⭐ Мой шортлист (${count})`;
+      applyActFilter(activeActFilter);
+    }
+
+    starBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.star;
+        const starred = getStarred();
+        if (starred[id]) delete starred[id];
+        else starred[id] = true;
+        saveStarred(starred);
+        renderShortlistState();
+      });
+    });
+
+    actFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => applyActFilter(btn.dataset.af));
+    });
+
+    if (showShortlistBtn) {
+      showShortlistBtn.addEventListener('click', () => applyActFilter('starred'));
+    }
+
+    if (clearShortlistBtn) {
+      clearShortlistBtn.addEventListener('click', () => {
+        localStorage.removeItem(STAR_KEY);
+        activeActFilter = 'all';
+        renderShortlistState();
+      });
+    }
+
+    renderShortlistState();
+  }
 })();

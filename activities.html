@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Топ-15 активностей и секретных мест — Куала-Лумпур &amp; Фукуок 2027</title>
+  <meta name="description" content="Deep-research подборка 15 лучших дополнительных активностей в Куала-Лумпуре и на Фукуоке для семьи с ребёнком 8 лет: шоу, светлячки, каякинг, батик, Seawalker и закаты.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="./index.html" class="brand-logo">
+        <span style="font-size:1.55rem;">🌴</span>
+        <span>
+          <span class="brand-title">KL &amp; Phu Quoc</span>
+          <span class="brand-sub">Янв–Фев 2027 • 20 дней</span>
+        </span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="./index.html" class="nav-link">🗺️ Главный план</a></li>
+          <li><a href="./index.html#itinerary" class="nav-link">🗓️ По дням</a></li>
+          <li><a href="./activities.html" class="nav-link nav-tab-highlight active">✨ Топ-15 идей</a></li>
+          <li><a href="#kl-top" class="nav-link">🇲🇾 КЛ (7)</a></li>
+          <li><a href="#pq-top" class="nav-link">🇻🇳 Фукуок (8)</a></li>
+          <li><a href="./index.html#budget" class="nav-link">💰 Бюджет</a></li>
+          <li><a href="./index.html#checklist" class="nav-link">✅ Чек-лист</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Сменить тему">🌙 Вечер</button>
+        <button type="button" class="nav-btn-mobile" id="mobileMenuBtn" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top" style="padding-bottom:84px;">
+    <div class="hero-art" aria-hidden="true">
+      <svg class="hero-skyline-svg" viewBox="0 0 1440 260" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sunGlow2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fde68a" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.06"/>
+          </linearGradient>
+        </defs>
+        <circle cx="1140" cy="126" r="76" fill="url(#sunGlow2)"/>
+        <path d="M0,202 C220,174 420,226 690,198 C980,168 1210,218 1440,188 L1440,260 L0,260 Z" fill="rgba(45, 212, 191, 0.22)"/>
+        <path d="M0,224 C290,204 540,248 860,216 C1120,192 1280,228 1440,212 L1440,260 L0,260 Z" fill="var(--bg-page)"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="hero-badge">
+        <span>🔬 Deep Research 2026/2027</span>
+        <span>•</span>
+        <span>Без дублей базового плана</span>
+        <span>•</span>
+        <span>👨‍👩‍👦 Подобрано под вас + 8 лет</span>
+      </div>
+      <h1>Топ-15 <span>доп. активностей</span></h1>
+      <p class="hero-subtitle">
+        15 проверенных небанальных мест и приключений в <strong>Куала-Лумпуре (7)</strong> и на <strong>Фукуоке (8)</strong> — с учётом ваших 3 отелей, Китайского Нового года, сухого сезона и энергии 8-летнего путешественника. Отмечайте звёздочкой то, что хочется добавить в поездку!
+      </p>
+      <div class="hero-actions">
+        <a href="./index.html" class="btn btn-primary">← Вернуться к основному плану</a>
+        <a href="#kl-top" class="btn btn-hero-glass">🇲🇾 Идеи для КЛ (7)</a>
+        <a href="#pq-top" class="btn btn-hero-glass">🇻🇳 Идеи для Фукуока (8)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog -->
+  <section class="section" style="padding-top:36px;">
+    <div class="container">
+
+      <!-- Interactive Shortlist Bar -->
+      <div class="shortlist-bar" id="shortlistBar">
+        <div class="shortlist-stats">
+          <span class="shortlist-count" id="shortlistCountBadge">⭐ В шортлисте: 0 из 15</span>
+          <span id="shortlistBudgetText">Ориентир доп. трат на семью: <strong>0 €</strong></span>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-secondary btn-sm" id="showShortlistOnlyBtn">⭐ Показать выбранные</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="clearShortlistBtn">↺ Очистить</button>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="filter-bar" id="actFilterBar">
+        <button type="button" class="filter-pill active" data-af="all">Все 15</button>
+        <button type="button" class="filter-pill" data-af="kl">🇲🇾 Куала-Лумпур (7)</button>
+        <button type="button" class="filter-pill" data-af="pq">🇻🇳 Фукуок (8)</button>
+        <button type="button" class="filter-pill" data-af="kid">👦 Хит для 8 лет</button>
+        <button type="button" class="filter-pill" data-af="evening">🌅 Вечер и шоу</button>
+        <button type="button" class="filter-pill" data-af="nature">🌿 Природа и актив</button>
+        <button type="button" class="filter-pill" data-af="starred">⭐ Мой шортлист</button>
+      </div>
+
+      <!-- KL Section -->
+      <div id="kl-top" style="margin-bottom:44px;">
+        <div class="section-header" style="margin-bottom:20px;">
+          <span class="section-tag">🇲🇾 Куала-Лумпур • 7 идей</span>
+          <h2 class="section-title">Что добавить к Lucentia BBCC и Ascott Star KLCC</h2>
+        </div>
+
+        <div class="top15-grid">
+          <!-- #1 -->
+          <article class="act-card kl-card" data-aid="a1" data-acats="kl evening" data-eur="0">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#01</span>
+                <div>
+                  <h3 class="act-title">Храм Тянь Хоу (Thean Hou Temple) в море фонарей</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-gold">🇲🇾 КЛ</span>
+                    <span class="badge badge-tet">🏮 CNY-декор до 20 фев</span>
+                    <span class="badge badge-emerald">Бесплатно</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Один из самых красивых 6-ярусных китайских храмов ЮВА: в период Китайского Нового года весь двор и ярусы завешаны тысячами светящихся красных фонарей на фоне небоскрёбов КЛ.</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> вечер 29/30 янв (10 мин на Grab от Lucentia) или 13/14 фев к <strong>18:30</strong>, чтобы увидеть закат и момент зажжения фонарей.</div>
+            <div class="act-meta">
+              <span>⏱️ 1–1.5 часа</span>
+              <span>💰 <strong>0 €</strong> (только Grab ~3 €)</span>
+              <span>📍 10 мин от Lucentia</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Thean+Hou+Temple+Kuala+Lumpur">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a1">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #2 -->
+          <article class="act-card kl-card" data-aid="a2" data-acats="kl kid" data-eur="40">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#02</span>
+                <div>
+                  <h3 class="act-title">Immersify KL — 360° цифровой арт-мир у вашего дома</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-gold">🇲🇾 В LaLaport BBCC!</span>
+                    <span class="badge badge-purple">✨ Интерактив</span>
+                    <span class="badge badge-emerald">👦 Топ для 8 лет</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Новое масштабное иммерсивное пространство (30 000 кв. футов) в The Labs при LaLaport BBCC — буквально в одном комплексе с вашим отелем Lucentia! Зеркальные залы, цифровые водопады и интерактивные проекции.</p>
+            <div class="act-fit"><strong>🗓️ Идеальный слот:</strong> <strong>28 янв (11:30–14:30)</strong>, если придётся ждать заселения в Lucentia до 15:00, либо в любой тропический ливень.</div>
+            <div class="act-meta">
+              <span>⏱️ 1.5–2 часа (10:00–22:00)</span>
+              <span>💰 <strong>~40 €</strong> на троих</span>
+              <span>📍 2 мин пешком от Lucentia</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Immersify+KL+LaLaport+BBCC">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a2">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #3 -->
+          <article class="act-card kl-card" data-aid="a3" data-acats="kl nature kid" data-eur="22">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#03</span>
+                <div>
+                  <h3 class="act-title">KL Forest Eco Park — подвесные мосты в джунглях</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-gold">🇲🇾 Центр КЛ</span>
+                    <span class="badge badge-teal">🌿 Джунгли + небоскрёбы</span>
+                    <span class="badge badge-coral">⚠️ Закрыт по Пт!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">200-метровый подвесной Canopy Walk сквозь настоящий реликтовый тропический лес Bukit Nanas прямо у подножия телебашни KL Tower — контраст джунглей и стеклянных башен впечатляет и взрослых, и ребёнка.</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> утро <strong>30 янв (Сб)</strong> или <strong>14 фев (Вс)</strong> (08:30–10:00). <strong>Оплата на входе только наличными MYR!</strong></div>
+            <div class="act-meta">
+              <span>⏱️ 1–1.5 часа (08:00–16:30)</span>
+              <span>💰 <strong>~22 €</strong> (40 MYR взр, нал!)</span>
+              <span>📍 10 мин от обоих отелей</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=KL+Forest+Eco+Park+Kuala+Lumpur">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a3">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #4 -->
+          <article class="act-card kl-card" data-aid="a4" data-acats="kl nature kid" data-eur="50">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#04</span>
+                <div>
+                  <h3 class="act-title">KL Bird Park — крупнейший вольер свободного полёта</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-gold">🇲🇾 Botanical Garden</span>
+                    <span class="badge badge-emerald">👦 Топ для 8 лет</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Птицы-носороги, павлины, фламинго и яркие попугаи свободно ходят и летают прямо среди тропических дорожек. Есть шоу птиц и интерактивное кормление попугаев лори и страусов.</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> утро 29 или 30 янв (15 мин на Grab от Lucentia) — лучше до 11:30, пока не душно.</div>
+            <div class="act-meta">
+              <span>⏱️ 2–2.5 часа</span>
+              <span>💰 <strong>~50 €</strong> на троих</span>
+              <span>📍 15 мин от Lucentia</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=KL+Bird+Park+Kuala+Lumpur">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a4">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #5 -->
+          <article class="act-card kl-card" data-aid="a5" data-acats="kl kid" data-eur="15">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#05</span>
+                <div>
+                  <h3 class="act-title">Мастер-класс росписи батика в Central Market</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-gold">🇲🇾 Chinatown</span>
+                    <span class="badge badge-purple">🎨 Творчество</span>
+                    <span class="badge badge-emerald">👦 8 лет</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">За 40 минут прямо в кондиционированном здании Central Market ребёнок сам расписывает настоящий малайзийский батик (башни Петронас, гибискус, тигр) — восковой контур не даёт краскам смешиваться, получается идеальный сувенир!</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> <strong>30 янв (Сб)</strong> во время вашей прогулки по Чайнатауну (3 мин пешком от Petaling Street, без записи — например, <em>Aina Artwork</em>).</div>
+            <div class="act-meta">
+              <span>⏱️ 40–60 мин</span>
+              <span>💰 <strong>~15 €</strong> за 2–3 холста</span>
+              <span>📍 Внутри Central Market</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Central+Market+Kuala+Lumpur">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a5">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #6 -->
+          <article class="act-card kl-card" data-aid="a6" data-acats="kl kid nature" data-eur="45">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#06</span>
+                <div>
+                  <h3 class="act-title">SuperPark Malaysia — крытый спорт-парк у Петронас</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-gold">🇲🇾 Avenue K (KLCC)</span>
+                    <span class="badge badge-emerald">👦 Футбол + скалодром!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Финский крытый парк активностей в <strong>3 минутах пешком от Ascott Star KLCC</strong>: полосы препятствий, зиплайн, батуты, скалодром и интерактивная футбольная арена — для спортивного 8-летнего мальчика просто магнит!</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> <strong>13 или 14 февраля</strong> днём вместо музеев или если пойдёт дождь (нужны носки с прорезиненной подошвой).</div>
+            <div class="act-meta">
+              <span>⏱️ 2–3 часа</span>
+              <span>💰 <strong>~45 €</strong> (или только ребёнок + 1 взр)</span>
+              <span>📍 3 мин пешком от Ascott</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SuperPark+Malaysia+Avenue+K+Kuala+Lumpur">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a6">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #7 -->
+          <article class="act-card kl-card" data-aid="a7" data-acats="kl nature evening kid" data-eur="125">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#07</span>
+                <div>
+                  <h3 class="act-title">Светлячки Куала-Селангор + серебристые обезьяны + «Синие слёзы»</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-gold">🇲🇾 1.5ч от КЛ</span>
+                    <span class="badge badge-purple">✨ Магия природы</span>
+                    <span class="badge badge-emerald">👦 Вау-эффект</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Днём на холме Bukit Melawati вы кормите с рук дружелюбных пушистых серебристых лангуров (не путать с наглыми макаками Batu Caves!), а вечером плывёте на тихой лодке сквозь мангры, где тысячи светлячков мигают синхронно, как новогодние гирлянды + светящийся планктон Blue Tears!</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> вечер <strong>29 янв (Пт)</strong> (тур 14:30–21:30 с ужином на реке). Взять репеллент; вспышка на лодке запрещена!</div>
+            <div class="act-meta">
+              <span>⏱️ 6–7 часов (вечер)</span>
+              <span>💰 <strong>~125 €</strong> тур на троих с ужином</span>
+              <span>📍 Klook / GetYourGuide</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bukit+Melawati+Kuala+Selangor">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a7">☆ В шортлист</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Phu Quoc Section -->
+      <div id="pq-top">
+        <div class="section-header" style="margin-bottom:20px;">
+          <span class="section-tag">🇻🇳 Фукуок • 8 идей</span>
+          <h2 class="section-title">Приключения, шоу и дикая природа вне базового плана</h2>
+        </div>
+
+        <div class="top15-grid">
+          <!-- #8 -->
+          <article class="act-card" data-aid="a8" data-acats="pq evening kid" data-eur="45">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#08</span>
+                <div>
+                  <h3 class="act-title">Шоу «Awaken Sea» (17:00) &amp; «Symphony of the Sea» (19:45)</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Sunset Town</span>
+                    <span class="badge badge-coral">🚀 Флайборд + Аквабайки</span>
+                    <span class="badge badge-emerald">👦 8 лет</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Чемпионы мира на флайбордах и гидроциклах крутят сальто в воздухе в светящихся LED-костюмах с лазерами и залпами фейерверков прямо над морем у моста Kiss Bridge!</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> <strong>5 февраля (Пт, Канун Тета)</strong> — идеально стыкуется с вашим вечером в Sunset Town (<em>Awaken Sea</em> видно на закате с моста, а <em>Symphony</em> идёт в 19:45 до <em>Kiss of the Sea</em>!).</div>
+            <div class="act-meta">
+              <span>⏱️ 30–40 мин каждое шоу</span>
+              <span>💰 <strong>~0–45 €</strong> (Awaken с моста / Symphony с билетом)</span>
+              <span>📍 Kiss Bridge</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kiss+Bridge+Sunset+Town+Phu+Quoc">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a8">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #9 -->
+          <article class="act-card" data-aid="a9" data-acats="pq nature kid" data-eur="18">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#09</span>
+                <div>
+                  <h3 class="act-title">Каякинг по джунглевой реке Cửa Cạn (Кыакан)</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Север-запад</span>
+                    <span class="badge badge-emerald">🛶 Без волн • 8 лет</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Совершенно другой Фукуок: зеркальная тихая река сквозь мангровые заросли и пальмы нипа, выходящая к дикой песчаной косе. Нет волн и течений — безопасно и круто для всей семьи в двойных каяках.</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> утро <strong>2 фев (Вт)</strong> (спокойно вернётесь к 15:00 до работы!) или <strong>10 фев (Ср)</strong> по пути на Ông Lang.</div>
+            <div class="act-meta">
+              <span>⏱️ 1.5–2 часа</span>
+              <span>💰 <strong>~18 €</strong> (2 каяка + жилеты)</span>
+              <span>📍 25 мин от Valley Village</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cua+Can+River+Kayaking+Phu+Quoc">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a9">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #10 -->
+          <article class="act-card" data-aid="a10" data-acats="pq evening nature kid" data-eur="45">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#10</span>
+                <div>
+                  <h3 class="act-title">Ночная ловля кальмаров на закате (Night Squid Fishing)</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Море</span>
+                    <span class="badge badge-purple">🦑 Рыбалка + гриль</span>
+                    <span class="badge badge-emerald">👦 От 6+ лет</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Выход на традиционной деревянной лодке в 17:00 → закат с воды → включают мощные прожекторы на море → азартная ловля кальмаров на ручную леску + ужин свежепойманным уловом прямо на борту!</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> любой свободный вечер <strong>9–11 февраля</strong> (17:00–21:00). Если укачивает — выпить <em>Lokomotiv</em> за 30 мин.</div>
+            <div class="act-meta">
+              <span>⏱️ 4 часа (17:00–21:00)</span>
+              <span>💰 <strong>~45 €</strong> на троих с ужином</span>
+              <span>📍 Трансфер от отеля</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dinh+Cau+Pier+Phu+Quoc">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a10">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #11 -->
+          <article class="act-card" data-aid="a11" data-acats="pq evening" data-eur="25">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#11</span>
+                <div>
+                  <h3 class="act-title">Огненное шоу на песке в OCSEN Beach Bar</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Long Beach</span>
+                    <span class="badge badge-coral">🔥 Каждый день в 22:00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Культовый пляжный бар с оранжевыми пуфами всего в 7 минутах от Valley Village (<code>124 Trần Hưng Đạo</code>): каждый вечер в <strong>22:00</strong> фаер-артисты крутят огненные пои и посохи прямо у кромки ночного океана.</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> любой нерабочий вечер <strong>6–12 февраля</strong> после ужина (отличный вариант для тёплой островной ночи!).</div>
+            <div class="act-meta">
+              <span>⏱️ 1–1.5 часа (шоу 22:00)</span>
+              <span>💰 <strong>~25 €</strong> напитки/коктейли (вход 0)</span>
+              <span>📍 7 мин от Valley Village</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=OCSEN+Beach+Bar+and+Club+Phu+Quoc">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a11">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #12 -->
+          <article class="act-card" data-aid="a12" data-acats="pq nature kid" data-eur="145">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#12</span>
+                <div>
+                  <h3 class="act-title">Прогулка по дну моря — Seawalker (Namaste Coral Park)</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Архипелаг An Thới</span>
+                    <span class="badge badge-sky">🤿 Коралловый парк</span>
+                    <span class="badge badge-gold">Рост ~130+ см</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">В прозрачном кислородном шлеме («как космонавт») вы спускаетесь по лестнице на глубину 4–5 метров и гуляете пешком прямо по морскому дну среди кораллов и стай цветных рыб — без навыков дайвинга и с сухим лицом!</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> <strong>8 февраля (Пн)</strong> прямо во время вашего морского круиза по архипелагу An Thới (станция у острова Hòn Rỏi). Уточнить посадку шлема на плечах ребёнка!</div>
+            <div class="act-meta">
+              <span>⏱️ 15–20 мин под водой</span>
+              <span>💰 <strong>~145 €</strong> на троих (~48 €/чел)</span>
+              <span>📍 Hòn Rỏi / An Thới</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Namaste+Coral+Park+Phu+Quoc">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a12">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #13 -->
+          <article class="act-card" data-aid="a13" data-acats="pq evening" data-eur="0">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#13</span>
+                <div>
+                  <h3 class="act-title">Храм на скале Dinh Cậu и маяк на закате</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Duong Dong</span>
+                    <span class="badge badge-coral">🌅 Лучший закат</span>
+                    <span class="badge badge-emerald">Бесплатно</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Открыточный символ острова на природной скале у устья реки Duong Dong: красная крыша храма покровительницы моряков, сине-белый маяк и солнце, садящееся прямо в Сиамский залив.</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> за 40 минут до похода на <strong>Phu Quoc Night Market</strong> — они буквально в 5 минутах ходьбы друг от друга!</div>
+            <div class="act-meta">
+              <span>⏱️ 30–45 мин (17:20–18:10)</span>
+              <span>💰 <strong>0 €</strong></span>
+              <span>📍 10 мин от Valley Village</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dinh+Cau+Temple+Phu+Quoc">📍 Google Maps ↗</a>
+              <button type="button" class="star-btn" data-star="a13">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #14 -->
+          <article class="act-card" data-aid="a14" data-acats="pq nature kid" data-eur="10">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#14</span>
+                <div>
+                  <h3 class="act-title">Жемчужная ферма Ngọc Hiền + Медовая ферма Bee Farm</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Эко + Ремесло</span>
+                    <span class="badge badge-emerald">👦 Открытие устрицы!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">На крупнейшей жемчужной ферме Вьетнама при вас вскрывают живую устрицу и достают настоящую жемчужину (дети смотрят с открытым ртом!), а на тенистой <em>Phu Quoc Bee Farm</em> угощают свежим тропическим мёдом и показывают жизнь пчёл.</p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> <strong>11 февраля</strong> (если эко-день) или короткой остановкой по дороге на юг/север (шоурум Ngọc Hiền всего в 10 мин от вашего отеля!).</div>
+            <div class="act-meta">
+              <span>⏱️ 1.5–2 часа вместе</span>
+              <span>💰 <strong>~10 €</strong> (вход 0, дегустации/мёд)</span>
+              <span>📍 Cửa Lấp / центр острова</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ngoc+Hien+Pearl+Farm+Phu+Quoc">📍 Ngọc Hiền ↗</a>
+              <button type="button" class="star-btn" data-star="a14">☆ В шортлист</button>
+            </div>
+          </article>
+
+          <!-- #15 -->
+          <article class="act-card" data-aid="a15" data-acats="pq nature evening kid" data-eur="35">
+            <div class="act-head">
+              <div class="act-rank-title">
+                <span class="act-num">#15</span>
+                <div>
+                  <h3 class="act-title">Мыс Gành Dầu (вид на Камбоджу!) + Закатный SUP на Ông Lang</h3>
+                  <div class="act-badges" style="margin-top:6px;">
+                    <span class="badge badge-teal">🇻🇳 Дикий север</span>
+                    <span class="badge badge-sky">🏄 SUP на закате</span>
+                    <span class="badge badge-purple">+ Бонус: Troc's Kitchen</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="act-desc">Крайний северо-запад острова: через бирюзовую бухту видно острова Камбоджи, рыбацкие лачуги без толп и нетронутый пляж Rạch Tràm рядом. А на обратном пути — спокойный <strong>закатный SUP-борд</strong> на Ông Lang! <em>(Бонус рядом с отелем: семейный кулинарный мастер-класс <strong>Troc's Kitchen</strong> в Cửa Lấp — готовят фо и блинчики бань сео с детьми.)</em></p>
+            <div class="act-fit"><strong>🗓️ Когда встроить:</strong> <strong>10 февраля (Ср)</strong> — ваш свободный пляжный день с финишем на закате в <em>On The Rock (Mango Bay)</em>!</div>
+            <div class="act-meta">
+              <span>⏱️ Полдня</span>
+              <span>💰 <strong>~35 €</strong> (прокат SUP + дорога)</span>
+              <span>📍 45 мин до Gành Dầu</span>
+            </div>
+            <div class="act-footer">
+              <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ganh+Dau+Cape+Phu+Quoc">📍 Gành Dầu ↗</a>
+              <button type="button" class="star-btn" data-star="a15">☆ В шортлист</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>✨ Топ-15 идей • <a href="./index.html">← Вернуться на главную страницу поездки</a></p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Наверх">↑</button>
+  <script src="./script.js"></script>
+</body>
+</html>
