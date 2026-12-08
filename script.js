@@ -184,7 +184,7 @@
       setRemoteMode(next);
     });
   }
-  setRemoteMode(localStorage.getItem(REMOTE_KEY) === '1');
+  setRemoteMode(localStorage.getItem(REMOTE_KEY) !== '0');
 
   // 9. Day 16 Switcher (Safari vs Eco) synced with Budget Calculator
   const day16Btns = document.querySelectorAll('[data-day16]');
